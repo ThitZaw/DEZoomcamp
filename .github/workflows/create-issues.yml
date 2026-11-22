@@ -1,0 +1,25 @@
+name: Create issues from tasks
+
+on:
+  push:
+    branches: [turtle_watch]
+    paths:
+      - docs/tasks.md
+      - .github/workflows/create-issues.yml
+      - .github/scripts/create_issues.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  create-issues:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create one issue per task
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 .github/scripts/create_issues.py docs/tasks.md
