@@ -16,6 +16,7 @@ Source of truth (read these before doing any work):
 |---|---|
 | `docs/plan.md` | Project plan v1.0: scope, metrics, data-quality rules (DQ-01 to DQ-08), acceptance criteria |
 | `docs/tech-stack.md` | Tech stack decision v1.0 (Option B: GCP / Zoomcamp stack) and the zero-cost rules |
+| `docs/process.md` | How work is done: GitHub issues one at a time, acceptance criteria, regular commits |
 
 If these files and this one disagree, the `docs/` files win for project
 content. This file wins for how to work.
